@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Harshit Kumar | Java and full-stack developer</title>
+<meta name="description" content="Portfolio of Harshit Kumar, a final-year Computer Science (Cyber Security) student building secure Java, Spring Boot and React applications.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Figtree:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="progress" aria-hidden="true"></div>
+
+<header class="nav">
+  <a class="brand" href="#top">Harshit Kumar</a>
+  <button class="menu-btn" aria-expanded="false" aria-controls="links">Menu</button>
+  <nav id="links">
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#skills">Skills</a>
+    <a href="#journey">Journey</a>
+    <a href="#contact">Contact</a>
+    <button class="motion-btn" aria-pressed="false">Pause motion</button>
+  </nav>
+</header>
+
+<main id="main">
+<section class="hero" id="top">
+  <canvas id="net" aria-hidden="true"></canvas>
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <h1 aria-label="Harshit Kumar"><span class="word" data-split>Harshit</span><span class="word" data-split>Kumar</span></h1>
+      <p class="role">I build <span id="typed">secure REST APIs</span><span class="caret" aria-hidden="true"></span></p>
+      <p class="lead">Final-year B.Tech student in Computer Science (Cyber Security) in Bhopal. I work with Java, Spring Boot, React and PostgreSQL, and I'm looking for an entry-level software engineering role.</p>
+      <div class="actions">
+        <a class="btn primary magnetic" href="#projects">See my projects</a>
+        <a class="btn magnetic" href="#contact">Contact me</a>
+        <a class="btn magnetic" id="resume" href="assets/Harshit_Kumar_Resume.pdf" download hidden>Download resume</a>
+      </div>
+    </div>
+    <div class="portrait" id="portrait">
+      <div class="orbit o1" aria-hidden="true"><i>Java</i><i>Spring Boot</i><i>JWT</i></div>
+      <div class="orbit o2" aria-hidden="true"><i>React</i><i>PostgreSQL</i><i>REST</i></div>
+      <div class="photo"><img src="assets/harshit.jpg" alt="Portrait of Harshit Kumar" width="667" height="786"></div>
+    </div>
+  </div>
+
+  <div class="wrap pipeline">
+    <h2>Follow a request through my backend</h2>
+    <ol class="stages">
+      <li><button data-i="0">Client</button></li>
+      <li><button data-i="1">JwtFilter</button></li>
+      <li><button data-i="2">Controller</button></li>
+      <li><button data-i="3">Service</button></li>
+      <li><button data-i="4">Repository</button></li>
+      <li><button data-i="5">PostgreSQL</button></li>
+      <li class="packet" aria-hidden="true"></li>
+    </ol>
+    <p class="stage-note" aria-live="off"></p>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true"><div class="track">
+  <span>Java</span><span>Spring Boot</span><span>Spring Security</span><span>JWT</span><span>Hibernate</span><span>PostgreSQL</span><span>React.js</span><span>JavaScript</span><span>REST APIs</span><span>Git</span><span>Maven</span><span>Swagger</span>
+</div></div>
+
+<section id="about" class="light">
+  <div class="wrap about">
+    <h2 class="reveal">Security is part of the build, from the first endpoint</h2>
+    <p class="reveal">I've built two backend-heavy projects: a hyperlocal marketplace with three user roles, and an authentication service that detects brute-force attempts. Both use JWT and BCrypt. I want to join a team where I can build reliable, secure applications and keep learning.</p>
+    <dl class="stats">
+      <div class="reveal"><dt>CGPA out of 10</dt><dd data-count="8.35" data-dec="2">8.35</dd></div>
+      <div class="reveal"><dt>DSA problems solved on LeetCode, in Java</dt><dd data-count="200" data-suffix="+">200+</dd></div>
+      <div class="reveal"><dt>Projects with JWT authentication</dt><dd data-count="2">2</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="wrap">
+    <h2 class="reveal">Projects you can try</h2>
+
+    <article class="project reveal">
+      <div class="info">
+        <h3>OrionCart</h3>
+        <p class="kind">Full-stack hyperlocal marketplace</p>
+        <ul>
+          <li>Buyer, seller and admin roles with JWT, BCrypt and role-based access control</li>
+          <li>REST APIs for products, CSV bulk upload, orders, inventory and seller workflows</li>
+          <li>PostgreSQL schemas for orders, inventory, disputes, loyalty points and coupons</li>
+          <li>Finds shops within 20 km using the Haversine formula</li>
+          <li>Worked with teammates to add advanced features</li>
+        </ul>
+        <p class="stack">Java, Spring Boot, Spring Data JPA, Hibernate, PostgreSQL, React.js, JavaScript, HTML5, CSS3</p>
+        <a class="btn" href="https://github.com/harshitkmr03/orioncart" target="_blank" rel="noopener">View code on GitHub</a>
+      </div>
+      <div class="demo">
+        <p class="demo-title">Shop radius demo</p>
+        <p class="hint">Click or drag on the map to move the buyer. Arrow keys work too.</p>
+        <canvas id="radar" tabindex="0" aria-label="Map demo. Use arrow keys to move the buyer."></canvas>
+        <p id="radar-out" class="out" aria-live="polite"></p>
+        <p class="fine">Runs in your browser with made-up shop positions.</p>
+      </div>
+    </article>
+
+    <article class="project reveal">
+      <div class="info">
+        <h3>Secure Authentication and Threat Detection</h3>
+        <p class="kind">Spring Boot REST API</p>
+        <ul>
+          <li>Controller, Service and Repository layers with DTOs</li>
+          <li>Stateless JWT with a custom JwtFilter in the Spring Security chain</li>
+          <li>BCrypt password hashing</li>
+          <li>A PostgreSQL trigger locks an account after 3 failed logins in 5 minutes and creates a threat alert</li>
+          <li>Central exception handling and Swagger/OpenAPI docs</li>
+        </ul>
+        <p class="stack">Java, Spring Boot, Spring Security, JWT, Spring Data JPA, PostgreSQL</p>
+        <a class="btn" href="https://github.com/harshitkmr03/securitymonitor" target="_blank" rel="noopener">View code on GitHub</a>
+      </div>
+      <div class="demo" id="lock-demo">
+        <p class="demo-title">Account lockout demo</p>
+        <p class="hint">Send three wrong passwords and watch the account lock.</p>
+        <div class="shield">
+          <svg viewBox="0 0 120 130" aria-hidden="true">
+            <path class="shackle" d="M38 62V42a22 22 0 0 1 44 0v20"/>
+            <rect class="body" x="22" y="60" width="76" height="58" rx="12"/>
+            <circle class="hole" cx="60" cy="86" r="8"/><rect class="hole" x="56" y="88" width="8" height="16" rx="3"/>
+          </svg>
+          <div class="strikes" aria-hidden="true"><b></b><b></b><b></b></div>
+        </div>
+        <div class="actions">
+          <button class="btn danger" id="bad">Send wrong password</button>
+          <button class="btn" id="good">Send correct password</button>
+          <button class="btn" id="reset">Reset</button>
+        </div>
+        <ol class="log" id="log" aria-live="polite"></ol>
+        <p class="fine">A simulation in your browser. No real account or server is involved.</p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section id="skills" class="light">
+  <div class="wrap">
+    <h2 class="reveal">Skills</h2>
+    <p class="reveal">Filter by area, or by the project where I used it.</p>
+    <div class="filters reveal" role="group" aria-label="Filter skills">
+      <button data-f="all" aria-pressed="true">All</button>
+      <button data-f="lang" aria-pressed="false">Languages</button>
+      <button data-f="front" aria-pressed="false">Frontend</button>
+      <button data-f="back" aria-pressed="false">Backend and database</button>
+      <button data-f="tool" aria-pressed="false">Tools</button>
+      <button data-f="core" aria-pressed="false">Core CS</button>
+      <button data-f="orion" aria-pressed="false">Used in OrionCart</button>
+      <button data-f="auth" aria-pressed="false">Used in Auth system</button>
+    </div>
+    <ul class="skills" id="skill-list">
+      <li data-t="lang orion auth">Java</li><li data-t="lang">SQL</li><li data-t="lang orion">JavaScript</li>
+      <li data-t="front orion">React.js</li><li data-t="front orion">HTML5</li><li data-t="front orion">CSS3</li>
+      <li data-t="back orion auth">Spring Boot</li><li data-t="back auth">Spring Security</li><li data-t="back orion auth">JWT</li>
+      <li data-t="back orion auth">Spring Data JPA</li><li data-t="back orion">Hibernate</li><li data-t="back orion auth">REST APIs</li>
+      <li data-t="back orion auth">PostgreSQL</li>
+      <li data-t="tool">Git</li><li data-t="tool">GitHub</li><li data-t="tool">Maven</li><li data-t="tool auth">Swagger/OpenAPI</li><li data-t="tool">IntelliJ IDEA</li>
+      <li data-t="core">Data Structures and Algorithms</li><li data-t="core">OOP</li><li data-t="core">DBMS</li><li data-t="core">Operating Systems</li>
+    </ul>
+  </div>
+</section>
+
+<section id="journey">
+  <div class="wrap">
+    <h2 class="reveal">Journey so far</h2>
+    <ol class="timeline" id="timeline">
+      <li class="reveal"><time>2021</time><h3>Class X, ICSE</h3><p>St. Francis School, Banhora, Ranchi. 85.4%</p></li>
+      <li class="reveal"><time>2023</time><h3>Class XII, CBSE</h3><p>Ascot International School, Ranchi. 64.2%</p></li>
+      <li class="reveal"><time>July 2023</time><h3>Started B.Tech, CSE (Cyber Security)</h3><p>Lakshmi Narain College of Technology and Science, Bhopal. CGPA 8.35</p></li>
+      <li class="reveal"><time>2024</time><h3>IDS 4.0 innovation initiative</h3><p>Participant, CII Young Indians</p></li>
+      <li class="reveal"><time>2025</time><h3>Two certifications</h3><p>Data Structures and Backend with Java (Coursera). Generative AI Foundations (AWS Academy)</p></li>
+      <li class="reveal"><time>May 2027</time><h3>Expected graduation</h3><p>Open to entry-level software engineering roles</p></li>
+    </ol>
+  </div>
+</section>
+
+<section id="contact" class="cobalt">
+  <div class="wrap contact">
+    <div>
+      <h2 class="reveal">Hiring for an entry-level role? Let's talk.</h2>
+      <ul class="reach">
+        <li><a href="mailto:harshitkmr03@gmail.com">harshitkmr03@gmail.com</a> <button class="copy" data-copy="harshitkmr03@gmail.com">Copy</button></li>
+        <li><a href="tel:+919525788008">+91 95257 88008</a></li>
+        <li><a href="https://linkedin.com/in/harshitkmr03" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="https://github.com/harshitkmr03" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://leetcode.com/u/harshitkmr03" target="_blank" rel="noopener">LeetCode</a></li>
+      </ul>
+    </div>
+    <form id="form" novalidate>
+      <label>Your name<input name="name" autocomplete="name" required></label>
+      <label>Message<textarea name="message" rows="5" required></textarea></label>
+      <button class="btn primary" type="submit">Open in email app</button>
+      <p class="out" id="form-out" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap"><p>Harshit Kumar, Bhopal, Madhya Pradesh</p><a href="#top">Back to top</a></div></footer>
+<script src="script.js"></script>
+</body>
+</html>
